@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>StreamSave</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <img src="../icons/icon32.png" alt="" width="20" height="20">
+    <h1>StreamSave</h1>
+  </header>
+
+  <main>
+    <p id="status" class="status" hidden></p>
+
+    <section id="picker" hidden>
+      <div class="video-card">
+        <img id="thumb" alt="">
+        <div class="video-text">
+          <p id="title" class="title"></p>
+          <p id="meta" class="meta"></p>
+        </div>
+      </div>
+
+      <label class="field">
+        <span>Quality</span>
+        <select id="choice"></select>
+      </label>
+
+      <p id="warning" class="warning" hidden></p>
+      <button id="download" class="primary" type="button">Download</button>
+    </section>
+
+    <section id="jobs-section" hidden>
+      <div class="jobs-head">
+        <h2>Downloads</h2>
+        <button id="clear" class="link" type="button">Clear finished</button>
+      </div>
+      <ul id="jobs"></ul>
+    </section>
+  </main>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
